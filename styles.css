@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background: #f5f7ff;
+    color: #222;
+    line-height: 1.6;
+    background: linear-gradient(to right, #f5f7ff, #eef1ff);
+}
+
+#navbar {
+    width: 260px;
+    height: 100vh;
+    position: fixed;
+    background: #1e1e2f;
+    color: white;
+    padding: 25px 20px;
+    overflow-y: auto;
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+#navbar header {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+}
+
+#navbar a {
+    display: block;
+    color: #cfcfcf;
+    text-decoration: none;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    font-size: 15px;
+}
+
+#navbar a:hover {
+    background: #2f2f45;
+    color: white;
+    transform: translateX(5px);
+}
+
+#main-doc {
+    margin-left: 280px;
+    padding: 40px 35px;
+    max-width: 900px;
+}
+
+.main-section {
+    margin-bottom: 50px;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3 ease;
+}
+
+.main-section:hover {
+    transform: translateY(-3px);
+}
+
+h2 {
+    margin-bottom: 12px;
+    color: #1e3c72;
+    font-size: 22px;
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+footer {
+  width: 100%;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  background: #1e1e2f;
+  color: white;
+  position: relative;
+}
+
+.doc-img {
+  width: 100%;
+  max-width: 650px;
+  display: block;
+  margin: 15px auto;
+  margin-top: 15px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.doc-img:hover {
+    transform: scale(1.02);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@media (max-width: 768px) {
+  body {
+    flex-direction: column;
+  }
+
+  #navbar {
+    position: relative;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  #navbar a {
+    width: 100%;
+  }
+
+  #main-doc {
+    margin-left: 0;
+    padding: 20px;
+  }
+}
+
+#navbar a:active {
+    background: #444;
+}
